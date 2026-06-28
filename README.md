@@ -5,9 +5,8 @@ Este repositório contém a suíte de testes End-to-End (E2E) desenvolvida como 
 ## 👥 Equipe
 *(Preencha com os nomes dos integrantes do seu grupo de 3 a 4 pessoas)*
 - Heitor Barreto Campos
-- [Nome do Integrante 2]
-- [Nome do Integrante 3]
-- [Nome do Integrante 4]
+- Luiza Araujo
+- Rafael da Felicidade
 
 ## 🛠️ Tecnologias Utilizadas
 - **Node.js** e **TypeScript**
